@@ -80,9 +80,13 @@ I'm a passionate **Full-Stack Developer** focused on building modern, responsive
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=innovator1227-del&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=innovator1227-del&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=innovator1227-del&layout=compact&theme=tokyonight" height="180"/>
+</p>
 
 ---
 
