@@ -78,6 +78,14 @@ I'm a passionate **Full-Stack Developer** focused on building modern, responsive
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=innovator1227-del&show_icons=true&theme=tokyonight)
+
+---
+
 #  Let's Connect
 
 I'm always interested in learning, collaborating, and building useful software.
