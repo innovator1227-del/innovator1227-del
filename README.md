@@ -9,9 +9,6 @@ I'm a passionate **Full-Stack Developer** focused on building modern, responsive
 ## 🚀 About Me
 
 *  Full-Stack Developer passionate about building real-world applications
-*  Strong interest in **React.js** and modern frontend development
-*  Building backend applications with **Node.js & Express.js**
-*  Learning and implementing authentication, authorization, and secure APIs
 
 ---
 
@@ -78,23 +75,9 @@ I'm a passionate **Full-Stack Developer** focused on building modern, responsive
 
 ---
 
----
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=innovator1227-del&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=innovator1227-del&layout=compact&theme=tokyonight" height="180"/>
-</p>
-
----
 
 #  Let's Connect
 
-I'm always interested in learning, collaborating, and building useful software.
-
-If you're working on an interesting project or looking for a developer to collaborate with, feel free to connect with me.
 
 <div align="center">
 
@@ -104,11 +87,4 @@ If you're working on an interesting project or looking for a developer to collab
 
 </div>
 
----
-
-<div align="center">
-
-⭐ **Thanks for visiting my profile!**
-
-</div>
 
